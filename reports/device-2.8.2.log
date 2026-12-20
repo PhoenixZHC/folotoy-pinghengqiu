@@ -1,0 +1,41 @@
+[write]
+Chip is ESP32-C3 (QFN32) (revision v1.1)
+Flash will be erased from 0x00000000 to 0x00766fff...
+Wrote 7760944 bytes (2193062 compressed) at 0x00000000 in 18.3 seconds (effective 3395.3 kbit/s)...
+Hash of data verified.
+[boot]
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+I (1271) app_init: App version:      2.8.2
+I (1271) app_init: ELF file SHA256:  6f559a3cd...
+I (1406) bsp_disp: 显示就绪 240x320
+I (1444) bsp_btn: 按键就绪:ADC1_CH0 三键分压,短按 180ms 长按 500ms
+I (1456) bsp_audio: ES8311 就绪
+I (1475) bsp_audio: codec 打开 16000Hz/16bit/1ch
+I (1476) orbit: 32 boards, heap 242148, DMA largest 114688
+I (1579) bsp_motion: QMI8658A at 0x6B, gyro off
+I (1617) bsp_batt: CW2017 ready: SOC=95%, voltage=4125 mV
+I (11478) orbit: 10001 ms: play intervals 0 late>20ms 0 max 0 ms, samples 988 gaps 12 max age 38 ms, pixels 651008 bytes DMA wait 66785 us, heap min 242096
+I (21478) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 35 ms, pixels 1022848 bytes DMA wait 107645 us, heap min 242096
+I (31478) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 996 gaps 4 max age 81 ms, pixels 856000 bytes DMA wait 115888 us, heap min 242096
+I (41512) orbit: 10028 ms: play intervals 220 late>20ms 88 max 72 ms, samples 1000 gaps 2 max age 81 ms, pixels 12197356 bytes DMA wait 216103 us, heap min 242096
+I (51610) orbit: 10050 ms: play intervals 331 late>20ms 112 max 72 ms, samples 1001 gaps 4 max age 67 ms, pixels 14887724 bytes DMA wait 288343 us, heap min 242096
+I (61628) orbit: 10013 ms: play intervals 244 late>20ms 62 max 72 ms, samples 999 gaps 3 max age 89 ms, pixels 8359044 bytes DMA wait 239159 us, heap min 242056
+I (71648) orbit: 10024 ms: play intervals 354 late>20ms 110 max 71 ms, samples 1001 gaps 1 max age 67 ms, pixels 13502020 bytes DMA wait 271254 us, heap min 242056
+I (81669) orbit: 10020 ms: play intervals 249 late>20ms 54 max 71 ms, samples 995 gaps 7 max age 87 ms, pixels 7507148 bytes DMA wait 238916 us, heap min 242056
+[play]
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+I (1271) app_init: App version:      2.8.2
+I (1271) app_init: ELF file SHA256:  6f559a3cd...
+I (1406) bsp_disp: 显示就绪 240x320
+I (1446) bsp_btn: 按键就绪:ADC1_CH0 三键分压,短按 180ms 长按 500ms
+I (1458) bsp_audio: ES8311 就绪
+I (1477) bsp_audio: codec 打开 16000Hz/16bit/1ch
+I (1478) orbit: 32 boards, heap 242148, DMA largest 114688
+I (1581) bsp_motion: QMI8658A at 0x6B, gyro off
+I (1619) bsp_batt: CW2017 ready: SOC=95%, voltage=4125 mV
+I (11480) orbit: 10001 ms: play intervals 0 late>20ms 0 max 0 ms, samples 988 gaps 12 max age 32 ms, pixels 460800 bytes DMA wait 48916 us, heap min 242096
+I (21480) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (31480) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (41480) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (51480) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (61480) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096

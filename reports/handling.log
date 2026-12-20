@@ -1,0 +1,4 @@
+sensitivity 0: 32/32, reboot, 17->16, slower replay preserves record PASS
+sensitivity 1: 32/32, reboot, 17->16, slower replay preserves record PASS
+sensitivity 2: 32/32, reboot, 17->16, slower replay preserves record PASS
+85249 samples including 7353 missing, grip offset (+480,-320), noise +/-40 counts PASS

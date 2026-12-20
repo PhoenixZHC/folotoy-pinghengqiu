@@ -1,0 +1,36 @@
+ID   wall   hole   inflated grid
+01   14.0   29.0   connected
+02   14.0   28.0   connected
+03   14.0   24.0   connected
+04   14.0   26.0   connected
+05   15.0   21.0   connected
+06   14.0   21.0   connected
+07   14.0   23.0   connected
+08   14.0   19.0   connected
+09   10.0   15.0   connected
+10   10.0   14.0   connected
+11   10.0   13.0   connected
+12   10.0   12.0   connected
+13   10.0   11.0   connected
+14   10.0   41.8   connected
+15   10.0   11.0   connected
+16   10.0   12.0   connected
+17    7.0   11.0   connected
+18    7.0   11.0   connected
+19    7.0   11.0   connected
+20    7.0   11.0   connected
+21    7.0   11.0   connected
+22    7.0   11.0   connected
+23    7.0   11.0   connected
+24    7.0   11.0   connected
+25    7.0   11.0   connected
+26    7.0   11.0   connected
+27    7.0   11.0   connected
+28    7.0   11.0   connected
+29    7.0   11.0   connected
+30    7.0   11.0   connected
+31    7.0   11.0   connected
+32    7.0   11.0   connected
+PASS 32/32; minimum visible margins (wall, hole) in px: 7.0 11.0
+PASS keys, pads, magnet line of sight on 1 px grid, 6240 slider anchor/phase pairs
+PASS optional walks, paired portals, switch and bonus axes, primary and collection clearances [4, 4, 4, 10, 8, 8]

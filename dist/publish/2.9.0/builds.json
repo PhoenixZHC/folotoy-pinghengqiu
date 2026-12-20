@@ -1,0 +1,22 @@
+{
+  "zh-CN": {
+    "filename": "Orbit-Motion-2.9.0-zh-CN-full-0x0.bin",
+    "bytes": 8143040,
+    "offset": "0x0",
+    "sha256": "64df2f11c36ea70983f4292bfa017f73efc9d97d21269460b68bc3c0f280ce2a",
+    "elf_sha256": "4eec79d132f8cb5c622137236c48435324814cb7950b1df6ad4ab21879889fd9",
+    "archive": "firmware/build/firmware/64df2f11c36ea70983f4292bfa017f73efc9d97d21269460b68bc3c0f280ce2a",
+    "rv32_tests": "PASS 32/32, Motion check, bilingual menu, persistence",
+    "device_tests": "Startup and IMU sampling passed"
+  },
+  "en": {
+    "filename": "Orbit-Motion-2.9.0-en-full-0x0.bin",
+    "bytes": 8143040,
+    "offset": "0x0",
+    "sha256": "ef75626cc66f2b3fb6b028676edf7c552575f0ddd29b13161e0bfb3cb5495b60",
+    "elf_sha256": "ca119bef59753168afbd7b1a8005416113fd4c93218db7ab4f0d18847e96faa4",
+    "archive": "firmware/build/firmware/ef75626cc66f2b3fb6b028676edf7c552575f0ddd29b13161e0bfb3cb5495b60",
+    "rv32_tests": "PASS 32/32, Motion check, bilingual menu, persistence",
+    "device_tests": "NOT RUN"
+  }
+}

@@ -1,0 +1,4 @@
+PASS sampling worker stopped after one absent-chip check without retry
+PASS recoverable bus error, stalled readings, recovery and later dropout
+PASS Motion-only screen, all keys locked, silent wait, unchanged save, home and runtime recovery path
+9 frames compared, 112 transfers, 0.0 bytes per motion frame across 1 frames

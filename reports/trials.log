@@ -1,0 +1,10 @@
+PASS 212-byte upgrade, invalid times, independent fastest records, slower retry skips storage
+PASS 500 noisy stationary ticks: 9000 bytes, five timer windows, zero ball redraws; menus and grid match full frames
+PASS five audible ticks, open-pit warning, normal and mirrored HUD pickup flight
+PASS 97 collection thresholds, 9 selectable skins, old album migration, invalid records
+PASS booster edge hysteresis, re-entry and cruise cap
+PASS gate, key, pulse, magnet and counter-tilt, ice, sand, boost, reversing slider, rebound, rolling sound
+PASS timed, one life, mirror 32/32 each, separate records, timeout, lethal pit, restart
+PASS daily clear and calibration cancel restore non-daily randomness
+PASS 36525 daily dates across all 32 boards, leap day, reproducible restart, daily record
+8144 frames compared, 75371 transfers, 98621.1 bytes per motion frame across 6063 frames

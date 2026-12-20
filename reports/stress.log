@@ -1,0 +1,5 @@
+zero / tilt / brake / drift / pause / leave / fault / restart PASS
+one real fall and 140 isolated trap/reset cases PASS
+2880000 physical steps (8 simulated hours) across 32 boards, 34366 collision events PASS
+save recovery and unlock boundaries PASS
+13 effects, silence and 24s mix PASS peak 5798/32767

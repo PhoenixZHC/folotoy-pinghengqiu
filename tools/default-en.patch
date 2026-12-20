@@ -1,0 +1,11 @@
+--- a/firmware/main/orbit/game.c
++++ b/firmware/main/orbit/game.c
+@@ -176,7 +176,7 @@
+ }
+ void init_game(Game *g, const Save *s) {
+     *g = (Game){
+-        .save = {.magic = SAVE_MAGIC, .audio = 2, .sensitivity = 1}, .battery = -1, .rng = 0xbde4751u};
++        .save = {.magic = SAVE_MAGIC, .audio = 2, .sensitivity = 1, .english = 1}, .battery = -1, .rng = 0xbde4751u};
+     if (valid_save(s)) {
+         g->save = *s;
+     }

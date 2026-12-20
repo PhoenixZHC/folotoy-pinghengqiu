@@ -1,0 +1,5 @@
+PASS SDL language toggle, disk reload and More navigation
+PASS SDL paused sound controls, preview, save and return
+PASS desktop save retry at 2s across rollover and corrupted file preservation
+SDL event loop, focus freeze and auto-pause, motion, pause, restart, help, logbook, custom timer, storage and audio queue PASS
+PASS SDL Standard: fixed silent prompt, all three keys locked

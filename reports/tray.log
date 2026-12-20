@@ -1,0 +1,5 @@
+PASS 225 views, rim and underside in bounds, 31500 projected pit centres, no repeat traffic
+PASS four directions, diagonal, fixed HUD, bounded cadence, pause, return, mirror, loss and zero
+PASS calibrated grip, steady nonzero tilt with jitter, 792.3 bytes/frame over 100 steps
+PASS 8s gravity sweep, 126 camera changes and 400 recorded frames
+1358 frames compared, 6297 transfers, 38869.3 bytes per motion frame across 1345 frames

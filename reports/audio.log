@@ -1,0 +1,10 @@
+PASS legacy modes, independent previews, clamping, confirmed saves, reboot, paused IMU loss
+PASS 11 levels per bus, silence, four simultaneous cues, ducking, 160/240/320 block identity, peak 14782, synth 5580 bytes
+PASS score 0 loop 48.00s peak 6611 seam delta 31
+PASS score 1 loop 38.40s peak 7076 seam delta 98
+PASS score 2 loop 51.20s peak 7088 seam delta 2
+PASS score 3 loop 33.92s peak 6791 seam delta 48
+PASS score 4 loop 42.56s peak 7233 seam delta 15
+PASS five scores, 13 cues, triple pickup and speed-sensitive rolling
+PASS 24s sound settings reel, zero music, mute and recall
+147 frames compared, 776 transfers, 0.0 bytes per motion frame across 1 frames

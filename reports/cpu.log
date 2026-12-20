@@ -1,0 +1,176 @@
+ELF SHA256 4eec79d132f8cb5c622137236c48435324814cb7950b1df6ad4ab21879889fd9
+checking rendered 153600 bytes acb158121d6e5d
+standard rendered 153600 bytes 9f59bd4c099b6c
+sensor_bus rendered 153600 bytes 3ea300ddcc9afa
+sensor_stale rendered 153600 bytes 3dee0bfcec3809
+PASS RV32 Motion-only startup, no retry on Standard, separate fault recovery
+home rendered 153600 bytes c3a6309788c60a
+PASS RV32 audio matches 9600 host samples, four simultaneous effects and rolling
+calibrate rendered 153600 bytes b6c9847c640533
+level01 rendered 153600 bytes d81e45a35db03a
+clear rendered 153600 bytes 1abf743709a624
+flawless rendered 153600 bytes 84e6806b8c4643
+01 clear in 3.40s
+level02 rendered 153600 bytes cf288908658218
+02 clear in 3.26s
+level03 rendered 153600 bytes 153a829caebaba
+03 clear in 2.82s
+level04 rendered 153600 bytes b091b1740419b2
+04 clear in 4.22s
+level05 rendered 153600 bytes 67b3bd796f5e8e
+05 clear in 3.28s
+level06 rendered 153600 bytes d9091a15589e0b
+06 clear in 3.34s
+level07 rendered 153600 bytes 87f322221cc890
+07 clear in 3.84s
+level08 rendered 153600 bytes 719567f5f402da
+chapter rendered 153600 bytes ecdef63788175d
+08 clear in 4.30s
+level09 rendered 153600 bytes 282c33a4fcf0e1
+09 clear in 4.66s
+level10 rendered 153600 bytes d86e1029470237
+10 clear in 5.18s
+level11 rendered 153600 bytes 78f55e3aff7087
+11 clear in 4.70s
+level12 rendered 153600 bytes 1623c49ae9c5c1
+12 clear in 4.65s
+level13 rendered 153600 bytes f45feec5a8ebcc
+13 clear in 4.69s
+level14 rendered 153600 bytes 887e2ef3bb56bb
+14 clear in 5.44s
+level15 rendered 153600 bytes 5e4f0496786642
+15 clear in 5.82s
+level16 rendered 153600 bytes 474ae744a9fddd
+16 clear in 5.25s
+level17 rendered 153600 bytes 237aa5b8f7ced5
+17 clear in 6.80s
+level18 rendered 153600 bytes e3c71b6f8a578d
+18 clear in 6.39s
+level19 rendered 153600 bytes 4ea05810fbe98d
+19 clear in 6.81s
+level20 rendered 153600 bytes 9845630c04716f
+20 clear in 6.36s
+level21 rendered 153600 bytes 8aa4dc8f3b7880
+21 clear in 5.74s
+level22 rendered 153600 bytes 8c76675ea60cfc
+22 clear in 6.51s
+level23 rendered 153600 bytes 3cbdb4d19c9b60
+23 clear in 6.23s
+level24 rendered 153600 bytes 2c44e4476b5629
+24 clear in 8.05s
+level25 rendered 153600 bytes cc905954c09be3
+25 clear in 6.55s
+level26 rendered 153600 bytes cb2546633622f1
+26 clear in 6.57s
+level27 rendered 153600 bytes adb427a4ba6f26
+27 clear in 7.57s
+level28 rendered 153600 bytes 9907405fec08ab
+28 clear in 7.25s
+level29 rendered 153600 bytes 9a46c9fb4c79ba
+29 clear in 7.10s
+level30 rendered 153600 bytes f2017a50017587
+30 clear in 8.22s
+level31 rendered 153600 bytes 3f8538c90f75b9
+31 clear in 7.79s
+level32 rendered 153600 bytes d1bd4391ba856e
+32 clear in 7.93s
+finale rendered 153600 bytes c002b474214e26
+home_en rendered 153600 bytes 7370948604fb47
+more_en rendered 153600 bytes e998f8d33dce71
+guide_en rendered 153600 bytes 1601d7c78208f9
+options_en rendered 153600 bytes aefd7a723423ab
+zero_en rendered 153600 bytes c7350a40a3c0ab
+play_en rendered 153600 bytes 867253e6069874
+pause_en rendered 153600 bytes 374c544c45d415
+PASS RV32 bilingual home and language reload
+choose rendered 153600 bytes 4d6aa06f909123
+more rendered 153600 bytes c1003d0afcfcd6
+guide rendered 153600 bytes 48fc48c65ecd81
+options rendered 153600 bytes d6466eed30d9d9
+muted rendered 153600 bytes 980c5868c7baaf
+music rendered 153600 bytes a070d8293fa99f
+effects rendered 153600 bytes 06b4e7ea1fcc8f
+pause rendered 153600 bytes 9f39cf90e1a040
+fault rendered 153600 bytes d1cb6212a863d4
+bank01 rendered 153600 bytes 25134501e8aab6
+bank02 rendered 153600 bytes 72b04c658fd701
+bank03 rendered 153600 bytes de29e7ae8ac677
+bank04 rendered 153600 bytes e91d54af1f28be
+bank05 rendered 153600 bytes 50a3ec27f74c4e
+bank06 rendered 153600 bytes 5f771fb88008e0
+bank07 rendered 153600 bytes 1d2a3c1a2a3d6f
+bank08 rendered 153600 bytes 23c0c3ec25e151
+bank09 rendered 153600 bytes 2b0a89d93d6aa7
+bank10 rendered 153600 bytes ef5378d4a0f1c3
+bank11 rendered 153600 bytes 82042ec2084ae7
+bank12 rendered 153600 bytes 06f3992e2181d6
+bank13 rendered 153600 bytes feafcedbb5f660
+bank14 rendered 153600 bytes 4919bfd516a6e0
+bank15 rendered 153600 bytes e6081c7c0a45d1
+bank16 rendered 153600 bytes 3876ba93b9ab06
+bank17 rendered 153600 bytes b5125b91c29beb
+bank18 rendered 153600 bytes f460148d9688ae
+bank19 rendered 153600 bytes 7bb453e4011811
+bank20 rendered 153600 bytes 179eec9df87a77
+bank21 rendered 153600 bytes c26895c05d701b
+bank22 rendered 153600 bytes 1102209a60687b
+bank23 rendered 153600 bytes b642f60ed196a3
+bank24 rendered 153600 bytes 14b53d7a3a038e
+bank25 rendered 153600 bytes 74264dc657d303
+bank26 rendered 153600 bytes 573c398323a361
+bank27 rendered 153600 bytes 4ab6ee31688373
+bank28 rendered 153600 bytes f3f7ea49e9e55e
+bank29 rendered 153600 bytes 8329e3584a7f7a
+bank30 rendered 153600 bytes 7e9bb67980a3a0
+bank31 rendered 153600 bytes 4ceed91ab636fa
+bank32 rendered 153600 bytes 60751c8763370e
+master rendered 153600 bytes 0943377b7b853f
+fullhouse rendered 153600 bytes cc4ec8eb5b8681
+album rendered 153600 bytes 8efb46e10fbb25
+silver rendered 153600 bytes 14ff0a8870f7cd
+vortex rendered 153600 bytes 62a4ab7b2fc205
+landed rendered 153600 bytes 8dbb284cc17a1c
+locked rendered 153600 bytes 9b2225aedf6954
+trials rendered 153600 bytes 3712235abddbed
+steel rendered 153600 bytes 641cdbb66f3150
+skin8 rendered 153600 bytes 5131a72b5d315b
+guide2 rendered 153600 bytes 49ed5705edbb0d
+guide3 rendered 153600 bytes fc4e581222866e
+logbook rendered 153600 bytes 94712459952c89
+grades rendered 153600 bytes c447081038ee2f
+badges rendered 153600 bytes a83a7cb4398356
+empty_days rendered 153600 bytes 37c61aef512278
+guide4 rendered 153600 bytes b2a193372c6bdb
+guide5 rendered 153600 bytes 562cd2aa62a0bf
+guide6 rendered 153600 bytes b8202f2c456e8e
+lab rendered 153600 bytes 7ba0fa5e372fa9
+custom rendered 153600 bytes 971ca446e9f977
+rush rendered 153600 bytes c96e989740322a
+PASS RV32 logbook, guides, custom and expedition
+bridge rendered 153600 bytes 97ca600e749218
+open_rail rendered 153600 bytes 02f13685f290d4
+relic rendered 153600 bytes 6cb6d9fb13130d
+relic_win rendered 153600 bytes d1d7b20a3fcea9
+blue rendered 153600 bytes 47f9541f3d3a79
+PASS RV32 switch bonus, seal and paired portal with return to goal
+timed rendered 153600 bytes 0876c26026f8cd
+mirror rendered 153600 bytes 89ba062f8a3faf
+mirror_win rendered 153600 bytes 0242b678803670
+countdown rendered 153600 bytes 2d80fb7ad6b23b
+timeout rendered 153600 bytes 67c7b31ae32353
+date rendered 153600 bytes 983d491188d114
+sealed rendered 153600 bytes 3a2173cdcb6f07
+warning rendered 153600 bytes d959358cb57ac5
+skin_goal rendered 153600 bytes 3c732caea50ffc
+turnover rendered 153600 bytes 5450eefc69fb5f
+pause_lost rendered 153600 bytes ebd47ca254f85e
+east rendered 153600 bytes 405e93d8eae96a
+west rendered 153600 bytes bbbdd224d81596
+north rendered 153600 bytes 9384b9bddc1e5e
+south rendered 153600 bytes b3678f905588bc
+banked rendered 153600 bytes 21e5dba3a78137
+PASS RV32 tray projection in four directions and diagonal
+PASS RV32 fine tilt, 90ms braking, neutral stability and pit reset
+PASS RV32 face down, paused dropout, skin goal and exact deadline
+PASS RV32 trial clears in four modes, timer, skin, date, guides and closed pit
+PASS RV32 firmware game code 32/32, 96/96 crystals, portal recovery, reboot, navigation, RGB565 match

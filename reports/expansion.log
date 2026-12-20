@@ -1,0 +1,7 @@
+PASS save slots, generation wrap, 768 truncations, 6144 single-bit faults and invalid payload
+PASS 468-byte migration, 30 unique daily entries, best preserved, counters, badges, perfect book
+PASS 4096 expedition shuffles and restarts, 32 distinct first boards
+PASS 2048 custom combinations and 32 distinct expedition stages, independent records, defeat and restart
+PASS 4 seal runs, 8 two-way round trips and 8 switch runs, all via tilt to goal
+PASS 13 bridges, 13 breakable tiles, 10 arms, 15 repulsors and timed combos
+7735 frames compared, 83515 transfers, 92069.7 bytes per motion frame across 7592 frames

@@ -1,0 +1,42 @@
+ELF SHA256 4eec79d132f8cb5c622137236c48435324814cb7950b1df6ad4ab21879889fd9
+checking rendered 153600 bytes acb158121d6e5d
+standard rendered 153600 bytes 9f59bd4c099b6c
+home rendered 153600 bytes c3a6309788c60a
+home_en rendered 153600 bytes 7370948604fb47
+home rendered 153600 bytes c3a6309788c60a
+calibrate rendered 153600 bytes b6c9847c640533
+level01 rendered 153600 bytes d81e45a35db03a
+PASS RV32 default language, Motion check, missing chip, language persistence, gameplay
+01 clear in 3.40s
+02 clear in 3.26s
+03 clear in 2.82s
+04 clear in 4.22s
+05 clear in 3.28s
+06 clear in 3.34s
+07 clear in 3.84s
+08 clear in 4.30s
+09 clear in 4.66s
+10 clear in 5.18s
+11 clear in 4.70s
+12 clear in 4.65s
+13 clear in 4.69s
+14 clear in 5.44s
+15 clear in 5.82s
+16 clear in 5.25s
+17 clear in 6.80s
+18 clear in 6.39s
+19 clear in 6.81s
+20 clear in 6.36s
+21 clear in 5.74s
+22 clear in 6.51s
+23 clear in 6.23s
+24 clear in 8.05s
+25 clear in 6.55s
+26 clear in 6.57s
+27 clear in 7.57s
+28 clear in 7.25s
+29 clear in 7.10s
+30 clear in 8.22s
+31 clear in 7.79s
+32 clear in 7.93s
+PASS 32/32 boards, no falls, language retained

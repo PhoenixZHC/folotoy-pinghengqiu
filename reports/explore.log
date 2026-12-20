@@ -1,0 +1,5 @@
+PASS optional campaign: 32/32, 96/96, zero deaths or portals, persisted collection, replay
+PASS 24 portals, 72/72 landings reached by varying entry time, 72/72 exits to goal, pause and signal loss
+PASS independent clear, clean and three-crystal stars merged across retries
+PASS duplicate contact, pit reset, replay and per-item union, legacy record and invalid album
+38422 frames compared, 321005 transfers, 69822.1 bytes per motion frame across 37113 frames

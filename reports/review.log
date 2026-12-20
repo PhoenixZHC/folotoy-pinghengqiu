@@ -1,0 +1,10 @@
+PASS low battery enter/exit, idle rollover and wake, minute/pause checkpoints, 24 animated previews
+PASS clock rollover, jitter, bounded catchup, exact timer and stall protection
+PASS neutral trim capped at 32 counts, deliberate tilt excluded, recalibration resets trim
+PASS paused dropout, flip, timed pause, respawn with pickup and accepted date
+PASS 100 date edits, 638400 bytes
+PASS 30 skin selections, 894720 bytes
+PASS 5000 randomized menu and motion batches, skipped-frame rendering and DMA equivalence
+PASS 51200 variable-cadence motion comparisons across 32 boards
+PASS calibration drift, face down, missing input, resume, timeout, final-tick win, cancelled date
+56440 frames compared, 690857 transfers, 113636.1 bytes per motion frame across 50853 frames

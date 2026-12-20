@@ -1,0 +1,14 @@
+Python 3.14.4
+Pillow 12.1.1
+32 unique boards; 140 hazards
+297 localized sprites
+Shared 16-pixel strips: [24197, 4123] opaque source bytes: 10209460
+Artwork 7617356 bytes
+firmware/main/orbit/art.bin: OK
+firmware/main/orbit/art.h: OK
+firmware/main/orbit/boards.c: OK
+tests/boards.json: OK
+tests/routes.h: OK
+tests/artwork.sha256: OK
+PASS 505 opaque sprites and all interleaved alpha planes. Decoded SHA256 029c90e1a296a85bb23e05991f083ccb4cf9362599ec3293b7fc16d610ace358
+PASS clean regeneration of boards, paths, artwork and pixel digest

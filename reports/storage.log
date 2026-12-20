@@ -1,0 +1,4 @@
+PASS bounded automatic retries, capped at 30s, latest snapshot wins without advancing failed generation
+PASS mute and independent volume levels survive NVS slot reload
+PASS language changes survive NVS slot reload and preserve progress and volume
+PASS device storage code with fake NVS: legacy import, alternating slots, read/write/commit faults, fallback and repair

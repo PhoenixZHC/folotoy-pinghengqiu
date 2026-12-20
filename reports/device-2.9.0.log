@@ -1,0 +1,25 @@
+[write]
+Chip is ESP32-C3 (QFN32) (revision v1.1)
+Flash will be erased from 0x00000000 to 0x007c4fff...
+Wrote 8143040 bytes (2413834 compressed) at 0x00000000 in 24.2 seconds (effective 2688.3 kbit/s)...
+Hash of data verified.
+[boot]
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+I (1332) app_init: App version:      2.9.0
+I (1332) app_init: ELF file SHA256:  4eec79d13...
+I (1467) bsp_disp: 显示就绪 240x320
+I (1505) bsp_btn: 按键就绪:ADC1_CH0 三键分压,短按 180ms 长按 500ms
+I (1517) bsp_audio: ES8311 就绪
+I (1536) bsp_audio: codec 打开 16000Hz/16bit/1ch
+I (1537) orbit: 32 boards, heap 242148, DMA largest 114688
+I (1640) bsp_motion: QMI8658A at 0x6B, gyro off
+I (1678) bsp_batt: CW2017 ready: SOC=95%, voltage=4125 mV
+I (11539) orbit: 10001 ms: play intervals 0 late>20ms 0 max 0 ms, samples 988 gaps 12 max age 31 ms, pixels 460800 bytes DMA wait 32704 us, heap min 242096
+I (21539) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (31539) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (41539) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (51539) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (61539) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (71539) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (81539) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
+I (91539) orbit: 10000 ms: play intervals 0 late>20ms 0 max 0 ms, samples 1000 gaps 0 max age 7 ms, pixels 0 bytes DMA wait 0 us, heap min 242096
