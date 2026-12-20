@@ -1,0 +1,16 @@
+.tools/
+simulator/build/
+simulator/progress.sav*
+reports/frames/
+*.pcm
+*.raw
+__pycache__/
+/待清理/
+/dist/previous/
+/dist/*.zip
+/dist/*.zip.sha256
+/firmware/build/
+/firmware/managed_components/
+*.elf
+*.map
+*.pyc
