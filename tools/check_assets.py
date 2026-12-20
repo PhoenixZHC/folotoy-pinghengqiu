@@ -41,7 +41,9 @@ for lang in ("zh-CN", "en"):
     assert info["offset"] == "0x0" and len(image) == info["bytes"]
     assert hashlib.sha256(image).hexdigest() == info["sha256"]
     assert image[0x10000 + 176:0x10000 + 208].hex() == info["elf_sha256"]
-    assert (image == full) == (lang == "zh-CN")
+    # A local rebuild may have a different timestamp and ELF from the published pair.
+    if manifest["full_bin_sha256"] == builds["zh-CN"]["sha256"]:
+        assert (image == full) == (lang == "zh-CN")
     report = (root / "reports" / f"default-{lang}.log").read_text()
     assert report.startswith("ELF SHA256 " + info["elf_sha256"])
     assert "PASS 32/32 boards, no falls, language retained" in report

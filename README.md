@@ -8,6 +8,8 @@ FoloToy AI Passport Motion 专用离线体感滚珠游戏。轻压想去的一�
 
 [8 秒体感盒体实录](reports/Tray.mp4) · [135 秒玩法实录](reports/Orbit.mp4) · [32 关连续录像](reports/Tour.mp4) · [32 关全图](reports/atlas.png) · [五首配乐](reports/score.wav) · [音效试听](reports/cues.wav) · [验收报告](docs/验收报告.md)
 
+[封面](reports/星轨玩法图/01-游戏封面.png) · [倾斜与刹车图解](reports/星轨玩法图/02-倾斜控球.png) · [首关避洞示意](reports/星轨玩法图/03-避洞过关.png)。虚线路径仅用于图解，游戏内没有导航。
+
 ![游戏界面与四组棋盘](reports/screens.png)
 
 ## 2.9 双语首页

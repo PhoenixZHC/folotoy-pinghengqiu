@@ -6,6 +6,7 @@ reports/frames/
 *.raw
 __pycache__/
 /待清理/
+/reports/星轨玩法图/*.zip
 /dist/previous/
 /dist/*.zip
 /dist/*.zip.sha256
